@@ -1,0 +1,17 @@
+name: EduMonitorStudent
+options:
+  bundleIdPrefix: com.edumonitor
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  EduMonitorStudent:
+    type: application
+    platform: iOS
+    sources:
+      - path: EduMonitorStudent
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.edumonitor.student
+        INFOPLIST_FILE: EduMonitorStudent/Info.plist
+        SWIFT_VERSION: "5.9"
+        CODE_SIGN_STYLE: Automatic
